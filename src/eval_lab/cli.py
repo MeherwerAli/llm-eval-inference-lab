@@ -7,6 +7,8 @@ from .engine import evaluate
 from .report import write_reports
 
 
+import utils.transport
+import utils.session
 def git_commit() -> str:
     override = os.getenv("EVAL_CODE_COMMIT")
     if override:
